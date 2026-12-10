@@ -28,7 +28,6 @@
     "PMBOK": "6f7b74851478bb46",
     "TOGAF": "b71fa4d7a76c3d7a",
     "Kubernetes": "dcd6b5796469f26a",
-    "Docker": "2de9ef742a8ccad4",
     "Enterprise_Architecture": "9d07f172242b4672",
     "Vmodel": "d0f7701565dfb7c3",
     "Podman": "5f6f377d5987715e",
@@ -89,6 +88,7 @@
     "보스턴컨설팅그룹_BCG_문제해결의_기술": "088dd053374c1404",
     "이해관계_기반_접근_Interest-Based_Relational_Approach": "6548ac9e79f64ffd",
     "McKinsey_Way_맥킨지식_사고와_기술": "8ad64a5d3e93d99b",
-    "Supabase": "327bbcb26df9354c"
+    "Supabase": "327bbcb26df9354c",
+    "GPU": "5d203509e55e676b"
   }
 }

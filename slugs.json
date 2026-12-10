@@ -93,6 +93,8 @@
     "GraphRAG": "31f7235683c9ad42",
     "LangChain": "caf7d24cad74ebfd",
     "LangGraph": "9e0ea7905f301d38",
-    "Ollama": "43712ea334cbad0c"
+    "Ollama": "43712ea334cbad0c",
+    "Docker": "6cae656bd89de9f9",
+    "LLMOps": "ea787243997d5ec1"
   }
 }

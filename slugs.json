@@ -89,6 +89,10 @@
     "이해관계_기반_접근_Interest-Based_Relational_Approach": "6548ac9e79f64ffd",
     "McKinsey_Way_맥킨지식_사고와_기술": "8ad64a5d3e93d99b",
     "Supabase": "327bbcb26df9354c",
-    "GPU": "5d203509e55e676b"
+    "GPU": "5d203509e55e676b",
+    "GraphRAG": "31f7235683c9ad42",
+    "LangChain": "caf7d24cad74ebfd",
+    "LangGraph": "9e0ea7905f301d38",
+    "Ollama": "43712ea334cbad0c"
   }
 }

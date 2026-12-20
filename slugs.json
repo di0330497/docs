@@ -106,6 +106,8 @@
     "SRE": "a2fd72093a058b10",
     "t_lc": "0d92612df9bb15aa",
     "t_s5": "177266e7437c0906",
-    "neo4j": "5f8284e4e75845f9"
+    "neo4j": "5f8284e4e75845f9",
+    "GraphQL": "abf9646719b72dbc",
+    "MongoDB": "da7d2e0dac0f0d20"
   }
 }
